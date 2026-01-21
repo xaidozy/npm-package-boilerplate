@@ -1,0 +1,1 @@
+export const NPM_PACKAGE_BOILERPLATE_VERSION = 1
